@@ -1,0 +1,3 @@
+14272e39f539b48dcf355cc3ee35a2400506c513b082e84081774d051a9de1d6  install.sh
+1b432b9ebb77fcc971e3c2dac0e83af85ff6255cbb6ec552339f3e5741ea3820  install-vicidial-ubuntu.sh
+d731f3f06b3a388ec40197f7a56fb6db8ec4eb8c562f8b0b33120cbfe83e757d  resume-install.sh
